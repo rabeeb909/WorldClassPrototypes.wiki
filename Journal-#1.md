@@ -1,0 +1,4 @@
+Casey VanHoof
+1/17/2017
+
+I have met with the owner of World Class Prototypes to get a more specific idea of what he wants he wants for the website and all the specs that he wants to come along with it.  I have emailed links to both Jordan and Rabeeb to check out the original website that he had so they know some background on the company. I have also been doing some research on different ways we can go about implementing the different specs that our company wants.  Lastly, I have reached out to Rabeeb and Jordan to tell them all the specs I got from my meeting and if they would like to meet with the owner as well to give their inputs.
