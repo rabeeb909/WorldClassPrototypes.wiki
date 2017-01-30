@@ -6,3 +6,6 @@ I spent 2 hours studying on creating a CMS website, it will allow the admin whic
 
 # 1/24/17
 Met up with the team today. We discussed the project and learned about a few websites the client likes and they would like theirs to me like theirs. I helped set up my team mates GVSU webpages, we will being using that to test our project.
+
+#1/29/17
+Spend 2 hours yesterday study on how to create a CMS webite. Today I spent 1 hour on studying about CMS websites and started creating a website on GVSU servers.
