@@ -10,3 +10,6 @@ This past week I have been putting together stuff for the feasibility report and
 2/6/2017
 
 This past weekend I started creating the issues and milestones for our backlog.  I have created all the very general issues and milestones we will have to accomplish throughout this process.  I have also posted the feasibility report and slides on the Wiki and did my peer evaluations.  I also have spent about 1 hour researching hosting websites and what they all offer with their packages.  Lastly, I have researched CakePHP and Bootstrap for a total of 2-2.5 hours this past weekend and hopefully will start development tomorrow to have something to show at our team meeting Thursday.
+
+2/11/2017-2/12/2017
+I spent around 4 hours developing the home page for our company's website so I can get feedback on the design.  I will be emailing him the design Monday morning and hopefully getting a response and be able to meet with the group Tuesday to go forward with the design and give people things to do.  I have also been continuing to research on deployment methods and looking at which hosting provider we want to use.
