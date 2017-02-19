@@ -14,3 +14,7 @@ This past weekend I started creating the issues and milestones for our backlog. 
 2/11/2017-2/12/2017
 
 I spent around 4 hours developing the home page for our company's website so I can get feedback on the design.  I will be emailing him the design Monday morning and hopefully getting a response and be able to meet with the group Tuesday to go forward with the design and give people things to do.  I have also been continuing to research on deployment methods and looking at which hosting provider we want to use.
+
+2/17/2017
+
+I spent about 2 hours working on the website development.  Didn't push anything up yet but trying to make improvements.  We also met as a team Thursday (2/16/2017) and talked about the project and how everyone was feeling and gave out some more work for everyone.  Then today I plan on working on the PowerPoint for the sprint presentations this week and also writing up the sprint report. 
