@@ -9,3 +9,6 @@ Met up with the team today. We discussed the project and learned about a few web
 
 #1/29/17
 Spend 2 hours yesterday study on how to create a CMS webite. Today I spent 1 hour on studying about CMS websites and started creating a website on GVSU servers.
+
+#2/21/17
+I been working with the team for the last 2 weeks and we have finished sprint 1. In sprint one we all worked together and for sprint 2 we all will have different tasks.
