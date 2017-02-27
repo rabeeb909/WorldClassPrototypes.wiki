@@ -18,3 +18,7 @@ I spent around 4 hours developing the home page for our company's website so I c
 2/17/2017
 
 I spent about 2 hours working on the website development.  Didn't push anything up yet but trying to make improvements.  We also met as a team Thursday (2/16/2017) and talked about the project and how everyone was feeling and gave out some more work for everyone.  Then today I plan on working on the PowerPoint for the sprint presentations this week and also writing up the sprint report. 
+
+2/27/2017
+
+I met with the customer this week Wednesday to get a guideline on what the customer wants for sprint 2 and what we had excepted to get done sprint 2.  We both came to agreement that we want to finish the order's page completely with fully functional backend that stores the data and sends it via email to the owner.  We also agreed to try and deploy the website to test our backend of the orders page to make sure it works correctly.  Lastly, we hope to get the text, pictures and videos from our customer in sprint 2 to have the correct pictures and text on the website. I have also begun developing more on the orders page, looking up PHP frameworks (probably will use CakePHP) and lastly deployment and hosting services to see which one the customer would like to use.
