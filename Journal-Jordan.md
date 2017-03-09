@@ -15,8 +15,12 @@ What I did: I continued to work on the database back end but I'm also having to 
 I don't know how the database will connect to the website but at least the database has some progress on it.
 
 # March 6 and 7 2017
-Time: ~8 hours of tutorials
+Time: ~8 hours of tutorials total
 
-What I did: I grew accustomed to working with boot strap as I finally got it to behave. 
+What I did: I grew accustomed to working with boot strap and getting used to web dev(still)
 
+# March 9 2017
+Time: ~4 hours
+
+What I did: I'm working on services1.html, I made a basic lay out that I think we can go with for this website. It's spring break so I'll have to show the team what I've been up to after.
 
