@@ -14,3 +14,9 @@ What I did: I continued to work on the database back end but I'm also having to 
 
 I don't know how the database will connect to the website but at least the database has some progress on it.
 
+# March 6 and 7 2017
+Time: ~8 hours of tutorials
+
+What I did: I grew accustomed to working with boot strap as I finally got it to behave. 
+
+
