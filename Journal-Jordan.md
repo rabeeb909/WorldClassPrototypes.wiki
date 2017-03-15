@@ -24,3 +24,7 @@ Time: ~4 hours
 
 What I did: I'm working on services1.html, I made a basic lay out that I think we can go with for this website. It's spring break so I'll have to show the team what I've been up to after.
 
+# March 10 2017
+Time: ~3 hours
+
+What I did: Downloaded all the pictures needed and continued making the website pretty, updated all the other .html to have a shared navbar.
