@@ -22,3 +22,7 @@ I spent about 2 hours working on the website development.  Didn't push anything 
 2/27/2017
 
 I met with the customer this week Wednesday to get a guideline on what the customer wants for sprint 2 and what we had excepted to get done sprint 2.  We both came to agreement that we want to finish the order's page completely with fully functional backend that stores the data and sends it via email to the owner.  We also agreed to try and deploy the website to test our backend of the orders page to make sure it works correctly.  Lastly, we hope to get the text, pictures and videos from our customer in sprint 2 to have the correct pictures and text on the website. I have also begun developing more on the orders page, looking up PHP frameworks (probably will use CakePHP) and lastly deployment and hosting services to see which one the customer would like to use.
+
+3/13/2017
+
+I did some developing for around 4 to 5 hours today finishing up the final touches and getting images from the customer and putting them on the website.  Along with the images, I added text for the customer where text was needed.  We also met as a team today and showed our progress over spring break and we have made some great progress over spring break together.  We might meet again Thursday to pull everything together for our sprint 2 presentation the following week.  We may also meet with the customer Friday to make sure he is on board with anything so we can go-live possibly before sprint 2 ends.
