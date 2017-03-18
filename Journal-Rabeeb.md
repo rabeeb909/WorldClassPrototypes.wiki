@@ -15,3 +15,7 @@ I been working with the team for the last 2 weeks and we have finished sprint 1.
 
 #2/24/17
 Forgot to commit sprint 1, so did that today. I have been emailing a hosting company for prices and got a reply today, now will discuss with corporate sponsor.
+
+
+#3-1-17 to 3-17-17
+I have been working with the team and we are making progress. Met up with team twice in person and lots of emails between each other. I have working on building the contact and order pages. The contact page a form for feedback and it sends email with context of the form data. I would saw I worked at-least 15 hours on the project in this 2 week period. 
