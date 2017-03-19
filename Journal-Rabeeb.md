@@ -18,4 +18,7 @@ Forgot to commit sprint 1, so did that today. I have been emailing a hosting com
 
 
 #3-1-17 to 3-17-17
-I have been working with the team and we are making progress. Met up with team twice in person and lots of emails between each other. I have working on building the contact and order pages. The contact page a form for feedback and it sends email with context of the form data. I would saw I worked at-least 15 hours on the project in this 2 week period. 
+I have been working with the team and we are making progress. Met up with team twice in person and lots of emails between each other. I have working on building the contact and order pages. The contact page a form for feedback and it sends email with context of the form data. I would say I worked at-least 15 hours on the project in this 2 week period. 
+
+#3-19-17
+Finished order page form layout yesterday. Also finished the adding a map to contact page. Still working on sending email with attachment for order page, will finish in sprint 3. Worked on project for 3 to 4 hours yesterday. Today I helped write the sprint 2 report with the group on google doc.    
