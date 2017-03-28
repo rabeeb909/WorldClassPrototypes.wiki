@@ -22,3 +22,7 @@ I have been working with the team and we are making progress. Met up with team t
 
 # 3-19-17
 Finished order page form layout yesterday. Also finished the adding a map to contact page. Still working on sending email with attachment for order page, will finish in sprint 3. Worked on project for 3 to 4 hours yesterday. Today I helped write the sprint 2 report with the group on google doc.    
+
+
+# 3-24-17 to 3-28-17
+I been meaning to write a journal for the last couple of days but keep forgetting. I have finished writing code for sending email with attachments but have not upload any code to GitHub, meeting with the team tomorrow to get the go to post code to GitHub. I also been working on connecting the website with google spreadsheet. I have the contact form data from the website being added to a spreadsheet and getting email using google script that someone add to the spreadsheet. I had to spend some time looking at google API to get the hang of google script. Trying to do the same for order page but finding it difficult to upload files into google drive. Also have been doing research to turn website into cms website, i have a few ideas and we deciding which to use.
