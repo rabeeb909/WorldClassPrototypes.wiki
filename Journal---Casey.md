@@ -26,3 +26,7 @@ I met with the customer this week Wednesday to get a guideline on what the custo
 3/13/2017
 
 I did some developing for around 4 to 5 hours today finishing up the final touches and getting images from the customer and putting them on the website.  Along with the images, I added text for the customer where text was needed.  We also met as a team today and showed our progress over spring break and we have made some great progress over spring break together.  We might meet again Thursday to pull everything together for our sprint 2 presentation the following week.  We may also meet with the customer Friday to make sure he is on board with anything so we can go-live possibly before sprint 2 ends.
+
+3/26/2017
+
+I met with the owner on 3/24 and we went over the design and development of the backend and front end.  He really liked the front end development and layout of the site which was great.  We told him what we had in mind for the backend development and what we already have completed and he said he liked that as well.  So we are on the right track to complete the orders page and hopefully go live before the end of sprint 3. The only other things we did discuss was new pictures and some text that he still needs to give us.  I have been researching and developing some back end stuff for the CMS part of the website as well.
