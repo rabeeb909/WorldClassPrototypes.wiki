@@ -30,3 +30,6 @@ I did some developing for around 4 to 5 hours today finishing up the final touch
 3/26/2017
 
 I met with the owner on 3/24 and we went over the design and development of the backend and front end.  He really liked the front end development and layout of the site which was great.  We told him what we had in mind for the backend development and what we already have completed and he said he liked that as well.  So we are on the right track to complete the orders page and hopefully go live before the end of sprint 3. The only other things we did discuss was new pictures and some text that he still needs to give us.  I have been researching and developing some back end stuff for the CMS part of the website as well.
+
+4/4/2017
+I have been working on the front end development of the website adding pop up buttons on the orders page so customers will be able to view some information about products without going back to the services page and reading more about it.  I have also been developing a new layout for the services page per the owners request so I have been doing that as well.  I have a meeting scheduled with the owner for Friday at 3pm with our group to discuss going live.  We should be going live with our site this weekend.
