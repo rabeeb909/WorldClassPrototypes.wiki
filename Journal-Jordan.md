@@ -28,3 +28,13 @@ What I did: I'm working on services1.html, I made a basic lay out that I think w
 Time: ~3 hours
 
 What I did: Downloaded all the pictures needed and continued making the website pretty, updated all the other .html to have a shared navbar.
+
+# March 18 2017
+Time: ~2 hours
+
+What I did: Trouble shoot why the icons weren't scaling on mobile... Took WAAAAY too long to figure it out
+
+# March 29 2017
+Time: ~2 hours
+
+What I did: Added carousels to the pages, it would've been simpler if they behaved how I thought they did but I had to go back and figure out how to properly contain them...
