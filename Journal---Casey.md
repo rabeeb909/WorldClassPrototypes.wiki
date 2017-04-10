@@ -33,3 +33,6 @@ I met with the owner on 3/24 and we went over the design and development of the 
 
 4/4/2017
 I have been working on the front end development of the website adding pop up buttons on the orders page so customers will be able to view some information about products without going back to the services page and reading more about it.  I have also been developing a new layout for the services page per the owners request so I have been doing that as well.  I have a meeting scheduled with the owner for Friday at 3pm with our group to discuss going live.  We should be going live with our site this weekend.
+
+4/10/2017
+Me and Rabeeb met with the owner on April 7th to show him our "finished" website.  We showed him the entire front end of the website and then demo'd the backend for him to show him where all the information went, how to access the information, and how it would be formatted in the email when they got it.  Overall, the meeting went great and the owner was very happy with what we accomplished and have for him. We are in the process of gathering all correct code for deployment and should have it online by the time we present Thursday.
