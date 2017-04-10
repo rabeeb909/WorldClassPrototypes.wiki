@@ -38,3 +38,8 @@ What I did: Trouble shoot why the icons weren't scaling on mobile... Took WAAAAY
 Time: ~2 hours
 
 What I did: Added carousels to the pages, it would've been simpler if they behaved how I thought they did but I had to go back and figure out how to properly contain them...
+
+# April 9 2017
+Time: ~3 hours
+
+What I did: Fixed a miscommunication error between me and Casey and fixed generic formatting throughout some of the .html files. A lot of just busy work.
