@@ -30,3 +30,7 @@ I been meaning to write a journal for the last couple of days but keep forgettin
 
 # 3-29-17 to 4-3-17
 I have been working on the cms part of the website. We decided on make a admin page which will load xml files into a textarea. We choose xml files because its easy to read for people who don't program. After the loading a xml file the content will be loaded into the textarea and user can make changes and save the content. Now we need to add some code to each page to get content from individual xml files for each page. We need to create individual xml files for each page and add all the writing into the xml files so when changed from admin page the website pages content will change.
+
+
+# 4-4-17 to 4-14-17
+Met up with corporate sponsor on 4-07-17 in Holland. We presented what we had so far and they were happy with the results. Showed how to change content of different pages. Also presented sprint 3 to class and got good responses. Now for the rest of the week I will finish creating all xml files for the web pages. I have done some research this week on to add a login in page with the password and username stored in a file, will implement that this week before the presentation. Also fixed a bug in contact form which was not sending form data to spread sheet because of a line code being changed unintentionally. 
