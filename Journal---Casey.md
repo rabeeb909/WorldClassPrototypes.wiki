@@ -36,3 +36,6 @@ I have been working on the front end development of the website adding pop up bu
 
 4/10/2017
 Me and Rabeeb met with the owner on April 7th to show him our "finished" website.  We showed him the entire front end of the website and then demo'd the backend for him to show him where all the information went, how to access the information, and how it would be formatted in the email when they got it.  Overall, the meeting went great and the owner was very happy with what we accomplished and have for him. We are in the process of gathering all correct code for deployment and should have it online by the time we present Thursday.
+
+4/17/2017
+This past week I have created the PowerPoint presentation for our sprint 3.  I went live with the website that we have on "cis467seniorproject.com" through GoDaddy the day before the sprint presentation so we could show the actual progress we have made over this semester which is pretty cool.  Also, I have been working on testing the contact page form on live environment and it works like a charm now and all the information gets sent to the email.  We still are working out the last bugs in the orders page but it seems to be working.  Lastly, we created the poster for the presentations and I sent that in via email on Tuesday.  Lastly, I updated our ZenHub project area with everything that is up to date.
