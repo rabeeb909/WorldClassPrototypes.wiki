@@ -39,3 +39,9 @@ Me and Rabeeb met with the owner on April 7th to show him our "finished" website
 
 4/17/2017
 This past week I have created the PowerPoint presentation for our sprint 3.  I went live with the website that we have on "cis467seniorproject.com" through GoDaddy the day before the sprint presentation so we could show the actual progress we have made over this semester which is pretty cool.  Also, I have been working on testing the contact page form on live environment and it works like a charm now and all the information gets sent to the email.  We still are working out the last bugs in the orders page but it seems to be working.  Lastly, we created the poster for the presentations and I sent that in via email on Tuesday.  Lastly, I updated our ZenHub project area with everything that is up to date.
+
+4/20/2017
+I updated the website on the live domain ("cis467seniorproject.com") for the presentations are the Engineering building downtown.  I had to add the new functionality of our CMS, and orders page that we recently wrapped up right after our Sprint 3 presentation.
+
+4/21/2017
+I created the title and abstract for our group and emailed that to you (Professor Adams). I created a rough draft for our lighting talk as well and Rabeeb, Jordan and I will revise and rehearse our presentation a couple times before next Tuesday when we present. Lastly, this upcoming week I will be creating the finishing touches on our final report and making sure we have everything together and ready to turn in for Tuesday's presentations. 
