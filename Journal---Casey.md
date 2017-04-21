@@ -32,16 +32,21 @@ I did some developing for around 4 to 5 hours today finishing up the final touch
 I met with the owner on 3/24 and we went over the design and development of the backend and front end.  He really liked the front end development and layout of the site which was great.  We told him what we had in mind for the backend development and what we already have completed and he said he liked that as well.  So we are on the right track to complete the orders page and hopefully go live before the end of sprint 3. The only other things we did discuss was new pictures and some text that he still needs to give us.  I have been researching and developing some back end stuff for the CMS part of the website as well.
 
 4/4/2017
+
 I have been working on the front end development of the website adding pop up buttons on the orders page so customers will be able to view some information about products without going back to the services page and reading more about it.  I have also been developing a new layout for the services page per the owners request so I have been doing that as well.  I have a meeting scheduled with the owner for Friday at 3pm with our group to discuss going live.  We should be going live with our site this weekend.
 
 4/10/2017
+
 Me and Rabeeb met with the owner on April 7th to show him our "finished" website.  We showed him the entire front end of the website and then demo'd the backend for him to show him where all the information went, how to access the information, and how it would be formatted in the email when they got it.  Overall, the meeting went great and the owner was very happy with what we accomplished and have for him. We are in the process of gathering all correct code for deployment and should have it online by the time we present Thursday.
 
 4/17/2017
+
 This past week I have created the PowerPoint presentation for our sprint 3.  I went live with the website that we have on "cis467seniorproject.com" through GoDaddy the day before the sprint presentation so we could show the actual progress we have made over this semester which is pretty cool.  Also, I have been working on testing the contact page form on live environment and it works like a charm now and all the information gets sent to the email.  We still are working out the last bugs in the orders page but it seems to be working.  Lastly, we created the poster for the presentations and I sent that in via email on Tuesday.  Lastly, I updated our ZenHub project area with everything that is up to date.
 
 4/20/2017
+
 I updated the website on the live domain ("cis467seniorproject.com") for the presentations are the Engineering building downtown.  I had to add the new functionality of our CMS, and orders page that we recently wrapped up right after our Sprint 3 presentation.
 
 4/21/2017
+
 I created the title and abstract for our group and emailed that to you (Professor Adams). I created a rough draft for our lighting talk as well and Rabeeb, Jordan and I will revise and rehearse our presentation a couple times before next Tuesday when we present. Lastly, this upcoming week I will be creating the finishing touches on our final report and making sure we have everything together and ready to turn in for Tuesday's presentations. 
