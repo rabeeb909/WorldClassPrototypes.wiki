@@ -34,3 +34,13 @@ I have been working on the cms part of the website. We decided on make a admin p
 
 # 4-4-17 to 4-14-17
 Met up with corporate sponsor on 4-07-17 in Holland. We presented what we had so far and they were happy with the results. Showed how to change content of different pages. Also presented sprint 3 to class and got good responses. Now for the rest of the week I will finish creating all xml files for the web pages. I have done some research this week on to add a login in page with the password and username stored in a file, will implement that this week before the presentation. Also fixed a bug in contact form which was not sending form data to spread sheet because of a line code being changed unintentionally. 
+
+
+# 4-19-17
+Created a login page to direct the sponsor to admin page. The username and password are validates from a list for username and password from a file. When user try's to go to admin page it redirects to login page. When user logins in then user is redirected to admin page and there is a logout button to logout.
+
+# 4-20-17
+Today went to presentation. I had fun, there were many great projects there.
+
+# 4-22-17
+Built all xml files for when the admin would like to change content. Connected the about page to the about xml file. Also worked on the final report.
