@@ -54,3 +54,7 @@ I created the title and abstract for our group and emailed that to you (Professo
 4/24/2017
 
 I created our Final Video demo showing how our website works, including how the backend of our website works with Gmail and how our content management systems works. I also compared our new site to the old site of World Class Prototypes to show where we started from complete scratch with no help, to where we ended up.  Overall, I thought this project was a great success.  I also have been help write the final report, getting the slides ready for presentation day and submitting the abstract and title.
+
+4/25/2017
+
+I finished up gathering all the correct webpages and code for the final push from Rabeeb and Jordan.  Me and Rabeeb finished up the CMS system and had it ready to present at the Final Presentation.  We also have the website fully functional and could go live with World Class Prototypes if they want to.  It was a great semester and our team worked great together.  Our presentation went well Tuesday night and we thought we gave our customer exactly what they wanted and he said he loves the new website and thinks it will be great for his company.  It was a great learning experience this semester with working with a real client and getting real world experience with website development will be something I won't forget.
