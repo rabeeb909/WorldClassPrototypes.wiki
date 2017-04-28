@@ -58,3 +58,7 @@ I created our Final Video demo showing how our website works, including how the 
 4/25/2017
 
 I finished up gathering all the correct webpages and code for the final push from Rabeeb and Jordan.  Me and Rabeeb finished up the CMS system and had it ready to present at the Final Presentation.  We also have the website fully functional and could go live with World Class Prototypes if they want to.  It was a great semester and our team worked great together.  Our presentation went well Tuesday night and we thought we gave our customer exactly what they wanted and he said he loves the new website and thinks it will be great for his company.  It was a great learning experience this semester with working with a real client and getting real world experience with website development will be something I won't forget.
+
+4/28/2017 - Last Journal
+
+After pushing the final commit to GitHub on the CaseyV branch I have talked to our customer about going live with the web application we developed for them under their domain.  They want to go live with it soon and just have to finish up editing text and pictures.  This is really cool to hear and see that they want to go live with our web application.  It just proves that we did do a great job in designing, implementing and finally deploying our web application.  It will be cool to see something we created go live on the internet and hopefully our development will aid their process in getting orders and landing new clients.  Really happy with how this semester went and how our projected turned out.
